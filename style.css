@@ -1,0 +1,351 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* border: 5px red solid; */
+  width: 100%;
+  height: 100vh;
+  color: white;
+  font-family: "Playfair Display", serif;
+  background-image: url(./assets/rose-petals.jpg);
+  background-size: cover;
+  background-attachment: fixed;
+}
+/* Cabeçalho */
+
+nav {
+  width: 100%;
+  background-color: #333;
+  color: #fff;
+  display: flex;
+  padding: 10px 20px;
+  border-bottom: solid 5px white;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav li {
+  margin: 10px;
+}
+nav li a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  text-decoration: none;
+  border: 1px solid #fff;
+  padding: 10px 10px;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+nav ul li a:hover {
+  background-color: #c92323;
+  color: #fff;
+  transition: 0.2s;
+  cursor: pointer;
+  border-radius: 10px;
+  border: 4px solid #ff0000;
+}
+
+.navegacao a {
+  color: #fff;
+  text-decoration: none;
+  border: 1px solid #fff;
+  padding: 10px 10px;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+.navegacao a:hover {
+  background-color: #c92323;
+  color: #fff;
+  transition: 0.2s;
+  cursor: pointer;
+  border-radius: 10px;
+  border: 4px solid #ff0000;
+}
+
+/* Formulário */
+form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+}
+
+.submit {
+  background-color: #c92323;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  margin-right: 30px;
+  font-size: 16px;
+}
+
+.submit:hover {
+  background-color: #625d5d;
+  color: red;
+  cursor: pointer;
+  transform: scale(1.1);
+  transition: 0.5s;
+}
+form input {
+  font-size: 16px;
+  border: none;
+  padding: 10px;
+  margin-right: 10px;
+}
+form p {
+  white-space: nowrap;
+}
+form p a {
+  font-size: 16px;
+  padding: 5px;
+  color: #fff;
+  text-decoration: none;
+}
+form a:hover {
+  color: #c92323;
+}
+
+input:focus {
+  outline: none;
+  border: 3px solid #c92323;
+}
+
+.Login {
+  padding: 10px;
+}
+.submit {
+  padding: 10px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-right: 20px;
+}
+
+.main {
+  height: 89%;
+  padding: 20px;
+  background-image: url(./assets/fundo1.jpg);
+  background-size: cover;
+  border-bottom: solid 20px black;
+
+  /* Conteúdo */
+}
+.conteudo {
+  display: flex;
+  flex-direction: column;
+  /* border: solid 1px red; */
+}
+
+h1 {
+  font-size: 70px;
+  margin-top: 5px;
+  margin-bottom: 20px;
+}
+h2 {
+  font-size: 40px;
+  font-weight: 300;
+}
+.texto p {
+  display: flex;
+  position: absolute;
+  top: 90%;
+  font-size: 35px;
+}
+/* -------------- */
+
+.titulo-quartos {
+  font-family: "Lora", serif;
+  width: 1500px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 0;
+  padding: 20px;
+  /* border: solid 1px red; */
+}
+.cards {
+  width: 1500px;
+  height: 700px;
+  color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto 0;
+  padding: 20px;
+  /* border: solid 1px red; */
+}
+
+.cards img {
+  width: 400px;
+  height: 300px;
+  border-bottom: #410c0c solid 30px;
+}
+.container-card {
+  padding: 10px;
+  background-color: rgb(196, 188, 188);
+}
+.container-card,
+.precos button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+}
+.quarto1 {
+  border: solid 1px rgba(255, 255, 255, 0.5);
+  border-radius: 10px;
+
+  padding: 10px;
+}
+.quarto2 {
+  padding: 10px;
+  margin: 10px;
+  border: solid 1px rgba(255, 255, 255, 0.5);
+  border-radius: 10px;
+}
+
+.quarto3 {
+  padding: 10px;
+  border: solid 1px rgba(255, 255, 255, 0.5);
+  border-radius: 10px;
+}
+
+.textos p {
+  font-size: 20px;
+}
+.precos {
+  margin-top: 20px;
+  font-weight: bold;
+}
+.precos p {
+  font-family: "Lora", serif;
+  font-size: 25px;
+}
+
+.btn-reservar {
+  font-size: 20px;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #c92323;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 6px;
+}
+.btn-reservar:hover {
+  background-color: #333;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.5s;
+  transform: scale(1.1);
+}
+/* cadastro */
+.container-cadastro {
+  font-family: "Raleway", sans-serif;
+  display: flex;
+  width: 1500px;
+  height: 700px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 0;
+  padding: 20px;
+}
+.Cadastro {
+  display: flex;
+  justify-content: center;
+  height: 500px;
+  width: 300px;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto 0;
+  padding: 20px;
+}
+
+.inp-cadastro {
+  margin: 10px;
+  width: 100%;
+  padding: 10px;
+  border: solid 1px #333;
+}
+label {
+  font-size: 20px;
+}
+.submit {
+  font-size: 20px;
+  padding: 10px 20px;
+  background-color: #c92323;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 6px;
+}
+.submit:hover {
+  background-color: #333;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.5s;
+  transform: scale(1.1);
+}
+input {
+  margin: 10px;
+  width: 100%;
+  padding: 10px;
+}
+
+.btn-cadastro button {
+  margin: 10px;
+  font-size: 20px;
+  padding: 10px 20px;
+  background-color: #c92323;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 6px;
+}
+.btn-cadastro button:hover {
+  background-color: #333;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.5s;
+  transform: scale(1.1);
+}
+
+/* Rodapé */
+footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+/* .btn-veja-quartos {
+  font-size: 20px;
+  padding: 20px 50px;
+  background-color: red;
+  color: #fff;
+  cursor: pointer;
+  margin-bottom: 20px;
+  border-radius: 20px;
+} */
+/* .btn-veja-quartos:hover {
+  background-color: #c92323;
+} */

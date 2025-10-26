@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Cadastro</title>
+  </head>
+ <header class="cabecalho">
+    <nav>
+      <div class="navegacao">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Contato.html">Contato</a></li>
+          <li><a href="Cadastro.html">Cadastro</a></li>
+        </ul>
+      </div>
+      <form>
+        <input type="Login" placeholder="Login" />
+        <input type="Senha" placeholder="Senha" />
+        <button class="submit" type="submit">Entrar</button>
+        <p>Não tem uma conta? <a href="Cadastro.html">Cadastre-se</a></p>
+      </nav>
+    </form>
+  </header>
+  <body>
+    <div class="container-cadastro">
+      <h1 class="h1-cadastro">Cadastro</h1>
+      <form class="Cadastro">
+        <label for="nome">Nome:</label>
+        <input
+          class="inp-cadastro"
+          type="text"
+          id="nome"
+          name="nome"
+          required
+        />
+        <br />
+        <label for="email">Email:</label>
+        <input
+          class="inp-cadastro"
+          type="email"
+          id="email"
+          name="email"
+          required
+        />
+        <br />
+        <label for="senha">Senha:</label>
+        <input
+          class="inp-cadastro"
+          type="password"
+          id="senha"
+          name="senha"
+          required
+        />
+        <br />
+        <div class="btn-cadastro">
+          <button type="submit-cadastro">Cadastrar</button>
+          <p>Já tem uma conta? <a href="index.html">Login</a></p>
+        </div>
+      </form>
+    </div>
+  </body>
+  <footer>Desenvolvido por Wesleyukaa</footer>
+</html>
